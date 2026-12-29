@@ -1,3 +1,4 @@
+#python evaluate.py --mode all#
 import argparse
 import json
 from pathlib import Path
@@ -14,7 +15,7 @@ WEIGHTS = WORK_DIR / "model_best.pth"
 CONFIG_FILE = WORK_DIR / "config_source.yaml"
 OUTPUT_DIR = WORK_DIR / "evaluation_best"
 
-DATASET_NAME = "ir_val"
+DATASET_NAME = "ir_val"#
 GT_JSON = Path(
     "D:/Deeplearning_code/yolov8/OSSA/dataset/annotations/ir_val.json"
 )
